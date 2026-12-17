@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  http: ^1.2.2
+  http: ^1.7.0
   # Mapas: flutter_map 8 (raster, multiplataforma) y coordenadas
   flutter_map: ^8.0.0
   latlong2: ^0.9.1
